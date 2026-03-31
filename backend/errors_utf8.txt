@@ -1,0 +1,599 @@
+﻿
+> [ERROR] COMPILATION 
+ERROR : 
+  [INFO] -----------------
+--------------------------
+------------------
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+80,13] cannot find symbol
+    symbol:   method 
+setName(java.lang.String)
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+81,13] cannot find symbol
+    symbol:   method setDe
+scription(java.lang.String
+)
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+82,13] cannot find symbol
+    symbol:   method setCo
+untry(java.lang.String)
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+88,14] cannot find symbol
+    symbol:   method 
+setName(java.lang.String)
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+89,14] cannot find symbol
+    symbol:   method setDe
+scription(java.lang.String
+)
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+90,14] cannot find symbol
+    symbol:   method setEn
+tryFee(java.lang.Double)
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+91,14] cannot find symbol
+    symbol:   method setDe
+stination(com.tourist.back
+end.models.Destination)
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[32,69] 
+cannot find symbol
+    symbol:   method 
+getUsername()
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[32,97] 
+cannot find symbol
+    symbol:   method 
+getPassword()
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[38,34] 
+constructor JwtResponse 
+in class com.tourist.backe
+nd.dto.JwtResponse cannot 
+be applied to given types;
+    required: no arguments
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[43,58] 
+cannot find symbol
+    symbol:   method 
+getUsername()
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[44,53] 
+constructor 
+MessageResponse in class c
+om.tourist.backend.dto.Mes
+sageResponse cannot be 
+applied to given types;
+    required: no arguments
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[46,55] 
+cannot find symbol
+    symbol:   method 
+getEmail()
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[47,53] 
+constructor 
+MessageResponse in class c
+om.tourist.backend.dto.Mes
+sageResponse cannot be 
+applied to given types;
+    required: no arguments
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[50,39] 
+cannot find symbol
+    symbol:   method 
+getUsername()
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[51,36] 
+cannot find symbol
+    symbol:   method 
+getEmail()
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[52,54] 
+cannot find symbol
+    symbol:   method 
+getPassword()
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[53,13] 
+cannot find symbol
+    symbol:   method setRo
+le(com.tourist.backend.mod
+els.Role)
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[55,34] 
+constructor 
+MessageResponse in class c
+om.tourist.backend.dto.Mes
+sageResponse cannot be 
+applied to given types;
+    required: no arguments
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/security/UserDeta
+ilsImpl.java:[26,69] 
+cannot find symbol
+    symbol:   method 
+getRole()
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/security/UserDeta
+ilsImpl.java:[28,21] 
+cannot find symbol
+    symbol:   method 
+getId()
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/security/UserDeta
+ilsImpl.java:[29,21] 
+cannot find symbol
+    symbol:   method 
+getUsername()
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/security/UserDeta
+ilsImpl.java:[30,21] 
+cannot find symbol
+    symbol:   method 
+getEmail()
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/security/UserDeta
+ilsImpl.java:[31,21] 
+cannot find symbol
+    symbol:   method 
+getPassword()
+> [ERROR] Failed to 
+execute goal org.apache.ma
+ven.plugins:maven-compiler
+-plugin:3.11.0:compile 
+(default-compile) on 
+project backend: 
+Compilation failure: 
+Compilation failure: 
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+80,13] cannot find symbol
+> [ERROR]   symbol:   
+method 
+setName(java.lang.String)
+> [ERROR]   location: 
+variable dest of type com.
+tourist.backend.models.Des
+tination
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+81,13] cannot find symbol
+> [ERROR]   symbol:   
+method setDescription(java
+.lang.String)
+> [ERROR]   location: 
+variable dest of type com.
+tourist.backend.models.Des
+tination
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+82,13] cannot find symbol
+> [ERROR]   symbol:   
+method setCountry(java.lan
+g.String)
+> [ERROR]   location: 
+variable dest of type com.
+tourist.backend.models.Des
+tination
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+88,14] cannot find symbol
+> [ERROR]   symbol:   
+method 
+setName(java.lang.String)
+> [ERROR]   location: 
+variable place of type com
+.tourist.backend.models.Pl
+ace
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+89,14] cannot find symbol
+> [ERROR]   symbol:   
+method setDescription(java
+.lang.String)
+> [ERROR]   location: 
+variable place of type com
+.tourist.backend.models.Pl
+ace
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+90,14] cannot find symbol
+> [ERROR]   symbol:   
+method setEntryFee(java.la
+ng.Double)
+> [ERROR]   location: 
+variable place of type com
+.tourist.backend.models.Pl
+ace
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/DataSeeder.java:[
+91,14] cannot find symbol
+> [ERROR]   symbol:   
+method setDestination(com.
+tourist.backend.models.Des
+tination)
+> [ERROR]   location: 
+variable place of type com
+.tourist.backend.models.Pl
+ace
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[32,69] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getUsername()
+> [ERROR]   location: 
+variable loginRequest of 
+type com.tourist.backend.d
+to.LoginRequest
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[32,97] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getPassword()
+> [ERROR]   location: 
+variable loginRequest of 
+type com.tourist.backend.d
+to.LoginRequest
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[38,34] 
+constructor JwtResponse 
+in class com.tourist.backe
+nd.dto.JwtResponse cannot 
+be applied to given types;
+> [ERROR]   required: no 
+arguments
+> [ERROR]   found:    java
+.lang.String,java.lang.Lon
+g,java.lang.String,java.la
+ng.String,java.util.List<j
+ava.lang.String>
+> [ERROR]   reason: 
+actual and formal 
+argument lists differ in 
+length
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[43,58] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getUsername()
+> [ERROR]   location: 
+variable signUpRequest of 
+type com.tourist.backend.d
+to.SignupRequest
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[44,53] 
+constructor 
+MessageResponse in class c
+om.tourist.backend.dto.Mes
+sageResponse cannot be 
+applied to given types;
+> [ERROR]   required: no 
+arguments
+> [ERROR]   found:    
+java.lang.String
+> [ERROR]   reason: 
+actual and formal 
+argument lists differ in 
+length
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[46,55] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getEmail()
+> [ERROR]   location: 
+variable signUpRequest of 
+type com.tourist.backend.d
+to.SignupRequest
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[47,53] 
+constructor 
+MessageResponse in class c
+om.tourist.backend.dto.Mes
+sageResponse cannot be 
+applied to given types;
+> [ERROR]   required: no 
+arguments
+> [ERROR]   found:    
+java.lang.String
+> [ERROR]   reason: 
+actual and formal 
+argument lists differ in 
+length
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[50,39] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getUsername()
+> [ERROR]   location: 
+variable signUpRequest of 
+type com.tourist.backend.d
+to.SignupRequest
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[51,36] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getEmail()
+> [ERROR]   location: 
+variable signUpRequest of 
+type com.tourist.backend.d
+to.SignupRequest
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[52,54] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getPassword()
+> [ERROR]   location: 
+variable signUpRequest of 
+type com.tourist.backend.d
+to.SignupRequest
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[53,13] 
+cannot find symbol
+> [ERROR]   symbol:   
+method setRole(com.tourist
+.backend.models.Role)
+> [ERROR]   location: 
+variable user of type com.
+tourist.backend.models.Use
+r
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/controllers/AuthC
+ontroller.java:[55,34] 
+constructor 
+MessageResponse in class c
+om.tourist.backend.dto.Mes
+sageResponse cannot be 
+applied to given types;
+> [ERROR]   required: no 
+arguments
+> [ERROR]   found:    
+java.lang.String
+> [ERROR]   reason: 
+actual and formal 
+argument lists differ in 
+length
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/security/UserDeta
+ilsImpl.java:[26,69] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getRole()
+> [ERROR]   location: 
+variable user of type com.
+tourist.backend.models.Use
+r
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/security/UserDeta
+ilsImpl.java:[28,21] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getId()
+> [ERROR]   location: 
+variable user of type com.
+tourist.backend.models.Use
+r
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/security/UserDeta
+ilsImpl.java:[29,21] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getUsername()
+> [ERROR]   location: 
+variable user of type com.
+tourist.backend.models.Use
+r
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/security/UserDeta
+ilsImpl.java:[30,21] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getEmail()
+> [ERROR]   location: 
+variable user of type com.
+tourist.backend.models.Use
+r
+> [ERROR] /C:/Users/Sura R
+aju/OneDrive/Desktop/touri
+st plan management/backend
+/src/main/java/com/tourist
+/backend/security/UserDeta
+ilsImpl.java:[31,21] 
+cannot find symbol
+> [ERROR]   symbol:   
+method getPassword()
+> [ERROR]   location: 
+variable user of type com.
+tourist.backend.models.Use
+r
+> [ERROR] -> [Help 1]
+> [ERROR] 
+> [ERROR] To see the full 
+stack trace of the 
+errors, re-run Maven with 
+the -e switch.
+> [ERROR] Re-run Maven 
+using the -X switch to 
+enable full debug logging.
+> [ERROR] 
+> [ERROR] For more 
+information about the 
+errors and possible 
+solutions, please read 
+the following articles:
+> [ERROR] [Help 1] http://
+cwiki.apache.org/confluenc
+e/display/MAVEN/MojoFailur
+eException
+
+
